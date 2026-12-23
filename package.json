@@ -1,0 +1,14 @@
+{
+  "name": "smart-campus",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "preview": "npm --prefix frontend run preview",
+    "install:frontend": "npm --prefix frontend install",
+    "dev:backend": "cd backend && ./mvnw spring-boot:run",
+    "test:backend": "cd backend && ./mvnw test"
+  }
+}

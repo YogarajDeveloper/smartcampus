@@ -1,0 +1,15 @@
+# Secrets: environment files (examples stay committed)
+.env
+.env.*
+!.env.example
+
+# Local databases (H2 files and their traces)
+*.db
+*.mv.db
+*.trace.db
+**/data/
+
+# Keys and credentials
+*.pem
+*.key
+*credentials*.json

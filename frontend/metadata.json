@@ -1,0 +1,8 @@
+{
+  "name": "Remix SmartCampus AI",
+  "description": "Complete Arts \u0026 Science College ERP Management System with dynamic theming and dedicated AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
